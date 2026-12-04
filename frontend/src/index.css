@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+/* Always reserve space for the vertical scrollbar, even on pages short
+   enough not to need one. Without this, switching between pages of
+   different heights (e.g. Dashboard <-> Profile) toggles the scrollbar
+   on/off, which shifts every max-w-*-mx-auto centered element (including
+   the sticky nav) sideways by the scrollbar's width — this is what makes
+   the header look "unstable" when navigating. */
+html {
+  scrollbar-gutter: stable;
+}
